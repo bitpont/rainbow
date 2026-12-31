@@ -3409,6 +3409,13 @@
         "no_active_session": "تحتاج إلى الاتصال بالداب قبل محاولة تبديل السلاسل"
       },
       "homepage": {
+        "bitpont": {
+          "title": "Bitpont · أدوات USDC",
+          "review": "اختر شبكة. راجع الرسوم والمستلمين على bitpont.com قبل التوقيع.",
+          "swap": "مبادلة",
+          "safe": "إرسال USDC لعدة مستلمين · يتطلب Safe",
+          "wallet": "إرسال USDC لعدة مستلمين · المحفظة"
+        },
         "trending": "الشائع",
         "recents": "الأحدث",
         "favorites": "المفضلة"

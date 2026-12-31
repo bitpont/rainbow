@@ -3409,6 +3409,13 @@
         "no_active_session": "Zincirleri değiştirmeye çalışmadan önce dapp'a bağlanmanız gerekiyor"
       },
       "homepage": {
+        "bitpont": {
+          "title": "Bitpont · USDC araçları",
+          "review": "Bir ağ seçin. İmzalamadan önce bitpont.com üzerinde ücretleri ve alıcıları kontrol edin.",
+          "swap": "Takas",
+          "safe": "Birden çok alıcıya USDC gönder · Safe gerekli",
+          "wallet": "Birden çok alıcıya USDC gönder · Cüzdan"
+        },
         "trending": "Gündemde",
         "recents": "Son",
         "favorites": "Favoriler"

@@ -3409,6 +3409,13 @@
         "no_active_session": "Anda perlu terhubung ke dapp sebelum mencoba beralih chain"
       },
       "homepage": {
+        "bitpont": {
+          "title": "Bitpont · Alat USDC",
+          "review": "Pilih jaringan. Periksa biaya dan penerima di bitpont.com sebelum menandatangani.",
+          "swap": "Tukar",
+          "safe": "Kirim USDC ke beberapa penerima · Perlu Safe",
+          "wallet": "Kirim USDC ke beberapa penerima · Dompet"
+        },
         "trending": "Tren",
         "recents": "Terkini",
         "favorites": "Favorit"

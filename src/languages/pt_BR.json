@@ -3409,6 +3409,13 @@
         "no_active_session": "Você precisa se conectar à dapp antes de tentar trocar de rede"
       },
       "homepage": {
+        "bitpont": {
+          "title": "Bitpont · Ferramentas de USDC",
+          "review": "Escolha uma rede. Confira as taxas e os destinatários em bitpont.com antes de assinar.",
+          "swap": "Trocar",
+          "safe": "Enviar USDC para vários destinatários · Requer Safe",
+          "wallet": "Enviar USDC para vários destinatários · Carteira"
+        },
         "trending": "Tendências",
         "recents": "Recentes",
         "favorites": "Favoritos"

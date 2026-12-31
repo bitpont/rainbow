@@ -3409,6 +3409,13 @@
         "no_active_session": "在尝试切换链之前，您需要先连接到dapp。"
       },
       "homepage": {
+        "bitpont": {
+          "title": "Bitpont · USDC 工具",
+          "review": "选择网络。签名前，请在 bitpont.com 核对费用和收款人。",
+          "swap": "兑换",
+          "safe": "批量发送 USDC · 需要 Safe",
+          "wallet": "批量发送 USDC · 钱包"
+        },
         "trending": "趋势",
         "recents": "最近",
         "favorites": "收藏夹"

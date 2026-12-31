@@ -3409,6 +3409,13 @@
         "no_active_session": "체인을 전환하기 전에 dapp에 연결해야 합니다"
       },
       "homepage": {
+        "bitpont": {
+          "title": "Bitpont · USDC 도구",
+          "review": "네트워크를 선택하세요. 서명 전에 bitpont.com에서 수수료와 수신자를 확인하세요.",
+          "swap": "스왑",
+          "safe": "여러 주소로 USDC 전송 · Safe 필요",
+          "wallet": "여러 주소로 USDC 전송 · 지갑"
+        },
         "trending": "트렌딩",
         "recents": "최근",
         "favorites": "즐겨찾기"

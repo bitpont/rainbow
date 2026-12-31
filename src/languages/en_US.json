@@ -3190,6 +3190,13 @@
         "no_active_session": "You need to connect to the dapp before attempting to switch chains"
       },
       "homepage": {
+        "bitpont": {
+          "title": "Bitpont · USDC tools",
+          "review": "Choose a network. Review fees and recipients on bitpont.com before signing.",
+          "swap": "Swap",
+          "safe": "Send USDC to multiple recipients · Safe required",
+          "wallet": "Send USDC to multiple recipients · Wallet"
+        },
         "trending": "Trending",
         "recents": "Recents",
         "favorites": "Favorites"

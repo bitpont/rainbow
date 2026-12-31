@@ -3409,6 +3409,13 @@
         "no_active_session": "チェーンを切り替える前に、dappに接続する必要があります"
       },
       "homepage": {
+        "bitpont": {
+          "title": "Bitpont · USDC ツール",
+          "review": "ネットワークを選択し、署名前に bitpont.com で手数料と送金先を確認してください。",
+          "swap": "スワップ",
+          "safe": "複数の宛先に USDC を送金 · Safe が必要",
+          "wallet": "複数の宛先に USDC を送金 · ウォレット"
+        },
         "trending": "トレンド",
         "recents": "最近",
         "favorites": "お気に入り"

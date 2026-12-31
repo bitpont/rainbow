@@ -51,6 +51,7 @@ import { useBrowserHistoryStore, type Site } from '../stores/browserHistoryStore
 import { useBrowserStore } from '../stores/browserStore';
 import { useFavoriteDappsStore, type FavoritedSite } from '../stores/favoriteDappsStore';
 import { getNameFromFormattedUrl } from '../utils/browserUtils';
+import { BitpontActions } from './BitpontActions';
 
 const HORIZONTAL_PAGE_INSET = 24;
 const MAX_RECENTS_TO_DISPLAY = 6;
@@ -92,6 +93,7 @@ export const Homepage = ({ tabId }: { tabId: string }) => {
         <Box gap={44}>
           <Trending goToUrl={goToUrl} />
           <Favorites goToUrl={goToUrl} tabId={tabId} />
+          <BitpontActions goToUrl={goToUrl} />
           <Recents goToUrl={goToUrl} />
         </Box>
       </ScrollView>
